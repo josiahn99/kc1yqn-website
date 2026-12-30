@@ -1,1 +1,1 @@
-{"entries": [{"time": "2026-12-30 08:13:59", "callsign": "KC1YQN", "tg_slot": "6"}], "system": {"hostname": "pi-star", "uptime": "up 5 weeks, 6 days, 4 hours, 6 minutes", "cpu_load": 0.19, "temperature": "temp=39.7'C", "memory": "163/972 MB", "disk": "4.5G/119G (4%)"}}
+{"entries": [{"time": "2026-12-30 08:13:59", "callsign": "KC1YQN", "tg_slot": "6"}], "system": {"hostname": "pi-star", "uptime": "up 5 weeks, 6 days, 4 hours, 10 minutes", "cpu_load": 0.1, "temperature": "temp=39.2'C", "memory": "163/972 MB", "disk": "4.5G/119G (4%)"}}
