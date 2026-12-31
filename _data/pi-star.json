@@ -1,1 +1,1 @@
-{"entries": [{"time": "2026-12-31 00:30:12", "callsign": "KC1VAX", "tg_slot": "6"}], "system": {"hostname": "pi-star", "uptime": "up 5 weeks, 6 days, 20 hours, 6 minutes", "cpu_load": 0.26, "temperature": "temp=39.7'C", "memory": "164/972 MB", "disk": "4.5G/119G (4%)"}}
+{"entries": [{"time": "2026-12-31 00:30:12", "callsign": "KC1VAX", "tg_slot": "6"}], "system": {"hostname": "pi-star", "uptime": "up 5 weeks, 6 days, 20 hours, 11 minutes", "cpu_load": 0.0, "temperature": "temp=39.2'C", "memory": "164/972 MB", "disk": "4.5G/119G (4%)"}}
